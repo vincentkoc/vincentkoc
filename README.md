@@ -68,6 +68,7 @@ I'm always open to building, contributing, collaborating, and chatting. Feel fre
 
 ### Recent Articles, Journal Papers and Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Pokémon Red running inside a Qwen model file](https://vincent.build/qwengameboy/)
 - [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](http://arxiv.org/abs/2611.32946v1)
 - [Making CI faster and 95% cheaper](https://vincent.build/openclaw-ci-cost-reduction/)
 - [ClawHub Security Signals: When VirusTotal, Static Analysis, and SkillSpector Disagree](http://arxiv.org/abs/2606.01494v1)
@@ -77,7 +78,6 @@ I'm always open to building, contributing, collaborating, and chatting. Feel fre
 - [Tiny QA Benchmark++: Ultra-Lightweight, Synthetic Multilingual Dataset Generation &amp; Smoke-Tests for Continuous LLM Evaluation](http://arxiv.org/abs/2505.12058v1)
 - [Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using the Model Context Protocol &lpar;MCP&rpar;](http://arxiv.org/abs/2506.11019v1)
 - [LLM Evaluation Complexities for Non-Latin Languages](https://live-comet-marketing-site.pantheonsite.io/blog/complexities-for-non-latin-languages-llm-evaluations/)
-- [Generative AI and Large Language Models in Language Preservation: Opportunities and Challenges](http://arxiv.org/abs/2501.11496v2)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
