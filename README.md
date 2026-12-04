@@ -69,7 +69,7 @@ I'm always open to building, contributing, collaborating, and chatting. Feel fre
 ### Recent Articles, Journal Papers and Blog Posts
 <!-- BLOG-POST-LIST:START -->
 - [Pokémon Red running inside a Qwen model file](https://vincent.build/qwengameboy/)
-- [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](http://arxiv.org/abs/2611.32946v1)
+- [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](http://arxiv.org/abs/2611.32946v2)
 - [Making CI faster and 95% cheaper](https://vincent.build/openclaw-ci-cost-reduction/)
 - [ClawHub Security Signals: When VirusTotal, Static Analysis, and SkillSpector Disagree](http://arxiv.org/abs/2606.01494v1)
 - [Native Observability &amp; Alerts for Your OpenClaw with Opik](https://live-comet-marketing-site.pantheonsite.io/blog/openclaw-observability/)
