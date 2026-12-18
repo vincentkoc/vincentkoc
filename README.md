@@ -17,17 +17,17 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 <!-- Keep project entries sorted newest-to-oldest by GitHub repository created_at. Use short display names where requested, e.g. tinyqa and synthetic research. -->
 
-- 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Proof tracker.
-- 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Shares agent chats.
+- 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Proof review log.
+- 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Exports AI chat logs.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🎮 [QwenGameBoy](https://github.com/vincentkoc/qwengameboy) - A Game Boy CPU compiled into Qwen-compatible neural network weights.
-- 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Parallel AI trials.
+- 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - AI trials in a CLI.
 - 🫧 [agentrinse](https://github.com/vincentkoc/agentrinse) - Safe, local-first cleanup planning for agentic development.
-- 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - llama.cpp tray UI.
+- 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - Tray UI for local AI.
 - 🧱 [libterminal](https://github.com/openclaw/libterminal) - Shared TypeScript terminal protocol, streaming, browser, Node, and Worker primitives.
 - 🌊 [tideglass](https://github.com/vincentkoc/tideglass) - Portable intent and preference profiles for local-first agents.
 - 🧭 [clawrouter](https://github.com/openclaw/clawrouter) - ClawRouter API gateway and provider router for OpenClaw services.
-- 🐙 [Octopool](https://github.com/openclaw/octopool) - Caches GitHub API reads.
+- 🐙 [Octopool](https://github.com/openclaw/octopool) - A shared GitHub API cache.
 - 🩹 [clawpatch](https://github.com/openclaw/clawpatch) - Maintainer tool to review code, patch bugs, and land PRs.
 - 📊 [ReleaseBar](https://github.com/steipete/ReleaseBar) - Release freshness dashboard for open source maintainers.
 - 🌾 [graincrawl](https://github.com/vincentkoc/graincrawl) - Local-first Granola notes archive with SQLite, Markdown export, snapshots, and TUI browsing.
@@ -43,7 +43,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧹 [clawsweeper](https://github.com/openclaw/clawsweeper) - Weekly OpenClaw issue and PR scanner that suggests what can close, and why.
 - 🗞️ [notcrawl](https://github.com/openclaw/notcrawl) - Local-first Notion crawler into SQLite and normalized Markdown.
 - 🧃 [tokenjuice](https://github.com/vincentkoc/tokenjuice) - Lean output compaction for terminal-heavy agent workflows.
-- 🔬 [REA](https://github.com/morluto/rea) - I help maintain Reverse Engineer Anything, a toolkit that lets coding agents trace how apps work, from visible behavior down to native binaries.
+- 🔬 [REA](https://github.com/morluto/rea) - Helps agents trace binaries.
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
 - 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Gateway link.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
@@ -58,7 +58,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧩 [ClawHub](https://github.com/openclaw/clawhub) - The public registry for publishing, versioning, and finding OpenClaw skills and plugins.
 - 🦞 [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant.
 - 🧬 [GEPA](https://github.com/gepa-ai/gepa) - AI-powered reflective text evolution for optimizing prompts, code, and agent behavior.
-- 🦙 [Llama for macOS](https://github.com/ggml-org/Llama-macOS) - Run local llama.cpp models from the Mac menu bar. I contributed fixes for model-cache handling, downloads, and API-key support.
+- 🦙 [Llama for macOS](https://github.com/ggml-org/Llama-macOS) - Menu bar LLM app.
 - 🧪 [tinyqa](https://github.com/vincentkoc/tiny_qa_benchmark_pp) - Ultra-lightweight LLM evaluation benchmark and synthetic generator for CI smoke tests.
 - 🔭 [opik-mcp](https://github.com/comet-ml/opik-mcp) - Developed an Anthropic-endorsed MCP server for Comet Opik.
 - 👻 [dexscraper](https://github.com/vincentkoc/dexscraper) - Real-time DexScreener scraper for multi-chain token discovery, filtering, and feed for bots.
