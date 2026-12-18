@@ -17,17 +17,17 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 <!-- Keep project entries sorted newest-to-oldest by GitHub repository created_at. Use short display names where requested, e.g. tinyqa and synthetic research. -->
 
-- 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Track my formal-math contributions to Open Math Agents, Google DeepMind’s formal-conjectures, and Left to Solve, with the submission and review status of each problem.
-- 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Bring a coding-agent conversation into OpenClaw, clean it locally, and review exactly what your team will receive.
+- 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Proof tracker.
+- 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Shares agent chats.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🎮 [QwenGameBoy](https://github.com/vincentkoc/qwengameboy) - A Game Boy CPU compiled into Qwen-compatible neural network weights.
-- 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Run reproducible experiments on prompts, programs, and training recipes in parallel, then check the best candidates against held-out examples.
+- 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Parallel AI trials.
 - 🫧 [agentrinse](https://github.com/vincentkoc/agentrinse) - Safe, local-first cleanup planning for agentic development.
-- 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - Run local llama.cpp models from the Windows system tray. I contributed fixes for model discovery and downloads.
+- 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - llama.cpp tray UI.
 - 🧱 [libterminal](https://github.com/openclaw/libterminal) - Shared TypeScript terminal protocol, streaming, browser, Node, and Worker primitives.
 - 🌊 [tideglass](https://github.com/vincentkoc/tideglass) - Portable intent and preference profiles for local-first agents.
 - 🧭 [clawrouter](https://github.com/openclaw/clawrouter) - ClawRouter API gateway and provider router for OpenClaw services.
-- 🐙 [Octopool](https://github.com/openclaw/octopool) - A self-hosted GitHub relay that lets a team share cached reads and spread API requests across its GitHub identities.
+- 🐙 [Octopool](https://github.com/openclaw/octopool) - Caches GitHub API reads.
 - 🩹 [clawpatch](https://github.com/openclaw/clawpatch) - Maintainer tool to review code, patch bugs, and land PRs.
 - 📊 [ReleaseBar](https://github.com/steipete/ReleaseBar) - Release freshness dashboard for open source maintainers.
 - 🌾 [graincrawl](https://github.com/vincentkoc/graincrawl) - Local-first Granola notes archive with SQLite, Markdown export, snapshots, and TUI browsing.
@@ -45,7 +45,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧃 [tokenjuice](https://github.com/vincentkoc/tokenjuice) - Lean output compaction for terminal-heavy agent workflows.
 - 🔬 [REA](https://github.com/morluto/rea) - I help maintain Reverse Engineer Anything, a toolkit that lets coding agents trace how apps work, from visible behavior down to native binaries.
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
-- 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Pair an ESP32 board with an OpenClaw gateway using an ESP-IDF component and example firmware.
+- 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Gateway link.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
 - 💾 [slacrawl](https://github.com/vincentkoc/slacrawl) - Command-line terminal app for Slack with SQLite backend and key-less wiretapping.
 - 🛰️ [discrawl](https://github.com/steipete/discrawl) - Mirror Discord into SQLite and search server history locally.
@@ -56,7 +56,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🐦 [finagotchi](https://github.com/vincentkoc/finagotchi) - Tamagotchi‑inspired AI agent that evolves with financial data, using SLMs and local graph.
 - 🧠 [openamnesia](https://github.com/vincentkoc/openamnesia) - Backfill `.md` memory files for agents locally from iMessage to Cursor logs with no APIs.
 - 🧩 [ClawHub](https://github.com/openclaw/clawhub) - The public registry for publishing, versioning, and finding OpenClaw skills and plugins.
-- 🦞 [OpenClaw](https://github.com/openclaw/openclaw) - I'm Chief Architect at OpenClaw, the open-source personal AI assistant. I work on the gateway, plugins, security, and observability.
+- 🦞 [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI assistant.
 - 🧬 [GEPA](https://github.com/gepa-ai/gepa) - AI-powered reflective text evolution for optimizing prompts, code, and agent behavior.
 - 🦙 [Llama for macOS](https://github.com/ggml-org/Llama-macOS) - Run local llama.cpp models from the Mac menu bar. I contributed fixes for model-cache handling, downloads, and API-key support.
 - 🧪 [tinyqa](https://github.com/vincentkoc/tiny_qa_benchmark_pp) - Ultra-lightweight LLM evaluation benchmark and synthetic generator for CI smoke tests.
