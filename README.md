@@ -19,6 +19,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Proof review log.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Exports AI chat logs.
+- 📱 [Handkite](https://github.com/vincentkoc/handkite) - iPhone control for agents.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🎮 [QwenGameBoy](https://github.com/vincentkoc/qwengameboy) - A Game Boy CPU compiled into Qwen-compatible neural network weights.
 - 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - AI trials in a CLI.
