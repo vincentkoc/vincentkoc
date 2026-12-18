@@ -20,6 +20,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Track my formal-math contributions to Open Math Agents, Google DeepMind’s formal-conjectures, and Left to Solve, with the submission and review status of each problem.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Bring a coding-agent conversation into OpenClaw, clean it locally, and review exactly what your team will receive.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
+- 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Run reproducible experiments on prompts, programs, and training recipes in parallel, then check the best candidates against held-out examples.
 - 🫧 [agentrinse](https://github.com/vincentkoc/agentrinse) - Safe, local-first cleanup planning for agentic development.
 - 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - Run local llama.cpp models from the Windows system tray. I contributed fixes for model discovery and downloads.
 - 🧱 [libterminal](https://github.com/openclaw/libterminal) - Shared TypeScript terminal protocol, streaming, browser, Node, and Worker primitives.
