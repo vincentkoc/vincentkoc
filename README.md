@@ -17,6 +17,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 <!-- Keep project entries sorted newest-to-oldest by GitHub repository created_at. Use short display names where requested, e.g. tinyqa and synthetic research. -->
 
+- 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Track my formal-math contributions to Open Math Agents, Google DeepMind’s formal-conjectures, and Left to Solve, with the submission and review status of each problem.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Bring a coding-agent conversation into OpenClaw, clean it locally, and review exactly what your team will receive.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🫧 [agentrinse](https://github.com/vincentkoc/agentrinse) - Safe, local-first cleanup planning for agentic development.
