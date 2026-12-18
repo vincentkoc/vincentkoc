@@ -19,6 +19,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Catalogs formal math results with links to Lean proofs, upstream submissions, and reviews.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Cleans coding-agent chats locally so you can review the conversation before sharing it in OpenClaw.
+- 📱 [Handkite](https://github.com/vincentkoc/handkite) - iPhone control for agents.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🎮 [QwenGameBoy](https://github.com/vincentkoc/qwengameboy) - A Game Boy CPU compiled into Qwen-compatible neural network weights.
 - 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Runs parallel trials on prompts and code, then retests the winners on held-out examples.
@@ -30,7 +31,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🐙 [Octopool](https://github.com/openclaw/octopool) - A self-hosted relay that caches GitHub API reads and routes requests across a team’s accounts.
 - 🩹 [clawpatch](https://github.com/openclaw/clawpatch) - Maintainer tool to review code, patch bugs, and land PRs.
 - 📊 [ReleaseBar](https://github.com/steipete/ReleaseBar) - Release freshness dashboard for open source maintainers.
-- 🌾 [graincrawl](https://github.com/vincentkoc/graincrawl) - Local-first Granola notes archive with SQLite, Markdown export, snapshots, and TUI browsing.
+- 🌾 [graincrawl](https://github.com/openclaw/graincrawl) - Archives Granola notes.
 - 🧭 [crawlbar](https://github.com/openclaw/crawlbar) - Menu bar control plane for local-first crawl apps.
 - 🧰 [crawlkit](https://github.com/openclaw/crawlkit) - Shared Go archive toolkit powering local-first crawl apps with config, SQLite, snapshots, and TUI surfaces.
 - ⏱️ [openclaw-rtt](https://github.com/openclaw/openclaw-rtt) - RTT timing measurements across OpenClaw npm releases.
@@ -47,8 +48,8 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
 - 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - An ESP-IDF component that pairs ESP32 boards with OpenClaw and handles gateway commands.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
-- 💾 [slacrawl](https://github.com/vincentkoc/slacrawl) - Command-line terminal app for Slack with SQLite backend and key-less wiretapping.
-- 🛰️ [discrawl](https://github.com/steipete/discrawl) - Mirror Discord into SQLite and search server history locally.
+- 💾 [slacrawl](https://github.com/openclaw/slacrawl) - Archives Slack in SQLite.
+- 🛰️ [discrawl](https://github.com/openclaw/discrawl) - Archives Discord in SQLite.
 - 🦞 [opik-openclaw](https://github.com/comet-ml/opik-openclaw) - Native Opik observability in OpenClaw to help with agent evaluation.
 - 🧩 [acpx](https://github.com/openclaw/acpx) - Headless CLI client for stateful Agent Client Protocol sessions.
 - 📁 [.skills](https://github.com/vincentkoc/dotskills) - Curated skills and skill registry, akin to dotfiles, for coding agents and OpenClaw.
