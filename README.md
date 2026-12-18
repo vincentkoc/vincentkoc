@@ -49,7 +49,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Gateway link.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
 - 💾 [slacrawl](https://github.com/openclaw/slacrawl) - Archives Slack in SQLite.
-- 🛰️ [discrawl](https://github.com/steipete/discrawl) - Mirror Discord into SQLite and search server history locally.
+- 🛰️ [discrawl](https://github.com/openclaw/discrawl) - Archives Discord in SQLite.
 - 🦞 [opik-openclaw](https://github.com/comet-ml/opik-openclaw) - Native Opik observability in OpenClaw to help with agent evaluation.
 - 🧩 [acpx](https://github.com/openclaw/acpx) - Headless CLI client for stateful Agent Client Protocol sessions.
 - 📁 [.skills](https://github.com/vincentkoc/dotskills) - Curated skills and skill registry, akin to dotfiles, for coding agents and OpenClaw.
