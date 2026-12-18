@@ -1,5 +1,5 @@
 # Profile README
 
-For each project in `README.md`, keep the emoji, linked name, and description on one bullet. Describe what the repository is or does in one short clause. Leave out Vincent’s roles, contributions, and credits.
+For each project in `README.md`, keep the emoji, linked name, and description on one bullet. Write one concise sentence explaining what the project does. Include a concrete detail, such as what it takes as input, what it produces, or where someone uses it. Leave out Vincent’s roles, contributions, and credits.
 
-Preview each edited bullet on the GitHub profile at phone (390 px) and desktop widths. If the name and description wrap onto two lines, shorten the description. Preserve project order and link targets when editing copy.
+Aim for one line in the desktop profile column when practical. Let the text wrap naturally on phones so readers still get the same explanation. Preserve project order and link targets when editing copy.
