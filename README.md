@@ -52,6 +52,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧠 [openamnesia](https://github.com/vincentkoc/openamnesia) - Backfill `.md` memory files for agents locally from iMessage to Cursor logs with no APIs.
 - 🦞 [openclaw](https://github.com/openclaw/openclaw/) - Personal AI assistant, contributing with CVEs and OTel to make lobsters safe.
 - 🧬 [GEPA](https://github.com/gepa-ai/gepa) - AI-powered reflective text evolution for optimizing prompts, code, and agent behavior.
+- 🦙 [Llama for macOS](https://github.com/ggml-org/Llama-macOS) - Run local llama.cpp models from the Mac menu bar. I contributed fixes for model-cache handling, downloads, and API-key support.
 - 🧪 [tinyqa](https://github.com/vincentkoc/tiny_qa_benchmark_pp) - Ultra-lightweight LLM evaluation benchmark and synthetic generator for CI smoke tests.
 - 🔭 [opik-mcp](https://github.com/comet-ml/opik-mcp) - Developed an Anthropic-endorsed MCP server for Comet Opik.
 - 👻 [dexscraper](https://github.com/vincentkoc/dexscraper) - Real-time DexScreener scraper for multi-chain token discovery, filtering, and feed for bots.
