@@ -39,6 +39,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧹 [clawsweeper](https://github.com/openclaw/clawsweeper) - Weekly OpenClaw issue and PR scanner that suggests what can close, and why.
 - 🗞️ [notcrawl](https://github.com/openclaw/notcrawl) - Local-first Notion crawler into SQLite and normalized Markdown.
 - 🧃 [tokenjuice](https://github.com/vincentkoc/tokenjuice) - Lean output compaction for terminal-heavy agent workflows.
+- 🔬 [REA](https://github.com/morluto/rea) - I help maintain Reverse Engineer Anything, a toolkit that lets coding agents trace how apps work, from visible behavior down to native binaries.
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
 - 💾 [slacrawl](https://github.com/vincentkoc/slacrawl) - Command-line terminal app for Slack with SQLite backend and key-less wiretapping.
