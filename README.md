@@ -45,6 +45,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧃 [tokenjuice](https://github.com/vincentkoc/tokenjuice) - Lean output compaction for terminal-heavy agent workflows.
 - 🔬 [REA](https://github.com/morluto/rea) - I help maintain Reverse Engineer Anything, a toolkit that lets coding agents trace how apps work, from visible behavior down to native binaries.
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
+- 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Pair an ESP32 board with an OpenClaw gateway using an ESP-IDF component and example firmware.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
 - 💾 [slacrawl](https://github.com/vincentkoc/slacrawl) - Command-line terminal app for Slack with SQLite backend and key-less wiretapping.
 - 🛰️ [discrawl](https://github.com/steipete/discrawl) - Mirror Discord into SQLite and search server history locally.
