@@ -48,7 +48,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🧪 [clawbench](https://github.com/openclaw/clawbench) - Agent benchmark that scores the harness, config, and model behavior with trace-based metrics.
 - 🔌 [ESP32 OpenClaw Node](https://github.com/openclaw/esp-openclaw-node) - Gateway link.
 - 🌀 [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA plugin for secure installation of OpenClaw with OpenShell.
-- 💾 [slacrawl](https://github.com/vincentkoc/slacrawl) - Command-line terminal app for Slack with SQLite backend and key-less wiretapping.
+- 💾 [slacrawl](https://github.com/openclaw/slacrawl) - Archives Slack in SQLite.
 - 🛰️ [discrawl](https://github.com/steipete/discrawl) - Mirror Discord into SQLite and search server history locally.
 - 🦞 [opik-openclaw](https://github.com/comet-ml/opik-openclaw) - Native Opik observability in OpenClaw to help with agent evaluation.
 - 🧩 [acpx](https://github.com/openclaw/acpx) - Headless CLI client for stateful Agent Client Protocol sessions.
