@@ -50,7 +50,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 🦞 [awesome-openclaw](https://github.com/vincentkoc/awesome-openclaw) - Curated awesome list for OpenClaw (formerly Moltbot/Clawdbot).
 - 🐦 [finagotchi](https://github.com/vincentkoc/finagotchi) - Tamagotchi‑inspired AI agent that evolves with financial data, using SLMs and local graph.
 - 🧠 [openamnesia](https://github.com/vincentkoc/openamnesia) - Backfill `.md` memory files for agents locally from iMessage to Cursor logs with no APIs.
-- 🦞 [openclaw](https://github.com/openclaw/openclaw/) - Personal AI assistant, contributing with CVEs and OTel to make lobsters safe.
+- 🦞 [OpenClaw](https://github.com/openclaw/openclaw) - I'm Chief Architect at OpenClaw, the open-source personal AI assistant. I work on the gateway, plugins, security, and observability.
 - 🧬 [GEPA](https://github.com/gepa-ai/gepa) - AI-powered reflective text evolution for optimizing prompts, code, and agent behavior.
 - 🦙 [Llama for macOS](https://github.com/ggml-org/Llama-macOS) - Run local llama.cpp models from the Mac menu bar. I contributed fixes for model-cache handling, downloads, and API-key support.
 - 🧪 [tinyqa](https://github.com/vincentkoc/tiny_qa_benchmark_pp) - Ultra-lightweight LLM evaluation benchmark and synthetic generator for CI smoke tests.
