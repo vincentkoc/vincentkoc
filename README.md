@@ -20,6 +20,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Bring a coding-agent conversation into OpenClaw, clean it locally, and review exactly what your team will receive.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🫧 [agentrinse](https://github.com/vincentkoc/agentrinse) - Safe, local-first cleanup planning for agentic development.
+- 🦙 [Llama for Windows](https://github.com/ggml-org/Llama-Windows) - Run local llama.cpp models from the Windows system tray. I contributed fixes for model discovery and downloads.
 - 🧱 [libterminal](https://github.com/openclaw/libterminal) - Shared TypeScript terminal protocol, streaming, browser, Node, and Worker primitives.
 - 🌊 [tideglass](https://github.com/vincentkoc/tideglass) - Portable intent and preference profiles for local-first agents.
 - 🧭 [clawrouter](https://github.com/openclaw/clawrouter) - ClawRouter API gateway and provider router for OpenClaw services.
