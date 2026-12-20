@@ -17,6 +17,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 <!-- Keep project entries sorted newest-to-oldest by GitHub repository created_at. Use short display names where requested, e.g. tinyqa and synthetic research. -->
 
+- 🪁 [Evening Flight](https://github.com/vincentkoc/evening-flight-theme) - Pairs painted day and night wallpapers with matching terminal and editor themes.
 - 📻 [ESP-Sideband](https://github.com/vincentkoc/esp-sideband) - Plots live and recorded radio signals from an ESP32 in your browser.
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Catalogs formal math results with links to Lean proofs, upstream submissions, and reviews.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Cleans coding-agent chats locally so you can review the conversation before sharing it in OpenClaw.
