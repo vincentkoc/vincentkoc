@@ -20,7 +20,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 - 📻 [ESP-Sideband](https://github.com/vincentkoc/esp-sideband) - Plots live and recorded radio signals from an ESP32 in your browser.
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Catalogs formal math results with links to Lean proofs, upstream submissions, and reviews.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Cleans coding-agent chats locally so you can review the conversation before sharing it in OpenClaw.
-- 📱 [Handkite](https://github.com/vincentkoc/handkite) - iPhone control for agents.
+- 📱 [Handkite](https://github.com/vincentkoc/handkite) - Lets AI agents complete tasks on a real iPhone by reading the screen, tapping, swiping, and typing.
 - 🗺️ [tinysz](https://github.com/vincentkoc/tinyshenzhen) - A tiny hand-painted-style explorable map of Shenzhen.
 - 🎮 [QwenGameBoy](https://github.com/vincentkoc/qwengameboy) - A Game Boy CPU compiled into Qwen-compatible neural network weights.
 - 🧪 [Autoresearch Swarm](https://github.com/vincentkoc/autoresearch-swarm) - Runs parallel trials on prompts and code, then retests the winners on held-out examples.
