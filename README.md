@@ -86,12 +86,12 @@ I'm always open to building, contributing, collaborating, and chatting. Feel fre
 - [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](http://arxiv.org/abs/2611.32946v2)
 - [Making CI faster and 95% cheaper](https://vincent.build/openclaw-ci-cost-reduction/)
 - [ClawHub Security Signals: When VirusTotal, Static Analysis, and SkillSpector Disagree](http://arxiv.org/abs/2606.01494v1)
+- [Native Observability &amp; Alerts for Your OpenClaw with Opik](https://live-comet-marketing-site.pantheonsite.io/blog/openclaw-observability/)
 - [The Dawn of Self-Optimizing AI Agents](https://www.forbes.com/councils/forbestechcouncil/2026/01/22/the-dawn-of-self-optimizing-ai-agents/)
+- [From Observability to Optimization: Announcing the Opik Agent Optimizer Public Beta](https://live-comet-marketing-site.pantheonsite.io/blog/automated-prompt-engineering/)
 - [Tiny QA Benchmark++: Ultra-Lightweight, Synthetic Multilingual Dataset Generation &amp; Smoke-Tests for Continuous LLM Evaluation](http://arxiv.org/abs/2505.12058v1)
 - [Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using the Model Context Protocol &lpar;MCP&rpar;](http://arxiv.org/abs/2506.11019v1)
-- [Generative AI and Large Language Models in Language Preservation: Opportunities and Challenges](http://arxiv.org/abs/2501.11496v2)
-- [The GenAI Compass: a UX framework to design generative AI experiences](https://uxdesign.cc/the-genai-compass-a-ux-framework-to-design-generative-ai-experiences-49a7d797c114?source=rss-79191c4a8149------2)
-- [Creating Synthetic User Research: Using Persona Prompting and Autonomous Agents](https://medium.com/data-science/creating-synthetic-user-research-using-persona-prompting-and-autonomous-agents-b521e0a80ab6?source=rss-79191c4a8149------2)
+- [LLM Evaluation Complexities for Non-Latin Languages](https://live-comet-marketing-site.pantheonsite.io/blog/complexities-for-non-latin-languages-llm-evaluations/)
 <!-- BLOG-POST-LIST:END -->
 
 <!--
