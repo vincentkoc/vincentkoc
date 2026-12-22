@@ -19,6 +19,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 - 🪁 [Evening Flight](https://github.com/vincentkoc/evening-flight-theme) - Pairs painted day and night wallpapers with matching terminal and editor themes.
 - 📻 [ESP-Sideband](https://github.com/vincentkoc/esp-sideband) - Plots live and recorded radio signals from an ESP32 in your browser.
+- 🖨️ [Overprint](https://github.com/vincentkoc/overprint) - A UI library that brings print typography to charts and tables.
 - 📐 [Solved Conjectures](https://github.com/vincentkoc/solved-conjectures) - Catalogs formal math results with links to Lean proofs, upstream submissions, and reviews.
 - 📡 [OpenClaw Beam](https://github.com/openclaw/beam) - Cleans coding-agent chats locally so you can review the conversation before sharing it in OpenClaw.
 - 📱 [Handkite](https://github.com/vincentkoc/handkite) - Lets AI agents complete tasks on a real iPhone by reading the screen, tapping, swiping, and typing.
