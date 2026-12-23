@@ -17,6 +17,7 @@ Some of my projects I have published or repositories I have been a maintainer fo
 
 <!-- Keep project entries sorted newest-to-oldest by GitHub repository created_at. Use short display names where requested, e.g. tinyqa and synthetic research. -->
 
+- 🩸 [Blood Anything](https://github.com/vincentkoc/blood-anything) - Ports functions to Blood and checks both versions on the same inputs.
 - 🪁 [Evening Flight](https://github.com/vincentkoc/evening-flight-theme) - Pairs painted day and night wallpapers with matching terminal and editor themes.
 - 📻 [ESP-Sideband](https://github.com/vincentkoc/esp-sideband) - Plots live and recorded radio signals from an ESP32 in your browser.
 - 🏋️ [OpenClaw Gym](https://pypi.org/project/openclaw-gym/) - Lets you test agents on file edits or train them with Prime Intellect.
